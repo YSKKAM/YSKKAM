@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Smart Classroom Assistant - Login</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="login-body">
+  <main class="login-container">
+    <section class="login-card card">
+      <h1 class="brand-title">🎓 Smart Classroom</h1>
+      <p class="subtitle">Sign in to continue</p>
+      <form id="loginForm" novalidate>
+        <label for="username">Username</label>
+        <input id="username" type="text" placeholder="Enter username" required />
+
+        <label for="password">Password</label>
+        <input id="password" type="password" placeholder="Enter password" required />
+
+        <p id="loginError" class="error-msg" aria-live="polite"></p>
+        <button type="submit" class="btn btn-primary btn-full">Login</button>
+      </form>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
